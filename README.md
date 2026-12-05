@@ -4,6 +4,12 @@ C++とDXGIで、このPCのGPU情報を表示する日本語コンソールア�
 複数GPUを列挙し、ソフトウェアアダプターが存在する場合も種類を明記して表示します。
 プロジェクト名はDX12_GPU_Infoですが、情報の取得にはDXGIを使用し、Direct3D 12デバイスは作成しません。
 
+## 解説記事
+
+実装の説明、ビルド手順、実機での実行結果は、次の記事にまとめています。
+
+[C++とDXGIでPCのGPU情報を表示する｜Visual Studio 2026用ソースコード・ソリューション全文](https://massie0414.com/index.php/game_production/directx/18386/)
+
 ## 必要な環境
 
 - Windows 10 / 11（x64）
