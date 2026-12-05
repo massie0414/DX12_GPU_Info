@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "DX12_GPU_Info", "DX12_GPU_Info\DX12_GPU_Info.vcxproj", "{264B44D9-F287-47CB-A50B-FA92ED415F26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{264B44D9-F287-47CB-A50B-FA92ED415F26}.Debug|x64.ActiveCfg = Debug|x64
+		{264B44D9-F287-47CB-A50B-FA92ED415F26}.Debug|x64.Build.0 = Debug|x64
+		{264B44D9-F287-47CB-A50B-FA92ED415F26}.Release|x64.ActiveCfg = Release|x64
+		{264B44D9-F287-47CB-A50B-FA92ED415F26}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E4ECF645-B3C4-4B86-89DC-632F91D5E35A}
+	EndGlobalSection
+EndGlobal
